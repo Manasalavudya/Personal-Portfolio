@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Personal Portfolio Website — Full Stack Python & React Application
 
 A complete, production-ready, responsive Personal Portfolio Website built for an aspiring **AI/ML Engineer, Python Developer, and Full Stack Web Developer**.
@@ -211,3 +212,7 @@ git push -u origin main
    - `VITE_API_URL=https://your-backend.onrender.com`
 5. Deploy! `frontend/vercel.json` automatically handles React Router SPA fallback routes.
 6. Update `CORS_ORIGINS` on Render to match your final Vercel URL (`https://your-portfolio.vercel.app`).
+=======
+# Personal-Portfolio
+A personal portfolio showcasing my skills in Python, AI/ML, and Web Development, along with my projects, education, certifications, and achievements. Designed with a modern, responsive interface to highlight my technical abilities and professional growth.
+>>>>>>> 35fca4cc1312931d2f9112b9c1c521d049194fbd
